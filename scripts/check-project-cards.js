@@ -2,7 +2,7 @@ const fs = require("fs");
 
 const html = fs.readFileSync("index.html", "utf8");
 const css = fs.readFileSync("css/main.css", "utf8");
-const cards = [...html.matchAll(/<article class="pane(?: wide)?">([\s\S]*?)<\/article>/g)];
+const cards = [...html.matchAll(/<article [^>]*class="pane(?: wide)?">([\s\S]*?)<\/article>/g)];
 
 if (cards.length === 0) {
   throw new Error("No project cards found");
@@ -32,4 +32,28 @@ if (!/\.pane-body \.links\s*{[^}]*position:\s*relative;[^}]*z-index:\s*2;/s.test
   throw new Error("Project footer links are not layered above the card link");
 }
 
-console.log(`Validated ${cards.length} clickable project cards`);
+const rows = [...html.matchAll(/<details class="row" data-project="([^"]+)" data-dir="([^"]+)">([\s\S]*?)<\/details>/g)];
+
+if (rows.length === 0) {
+  throw new Error("No project rows found");
+}
+
+for (const [, project, dir, row] of rows) {
+  if (!row.includes(`<span class="name">${project}</span>`)) {
+    throw new Error(`Row "${project}" does not show its own name`);
+  }
+  if (!html.includes(`id="${dir}"`)) {
+    throw new Error(`Row "${project}" is in "${dir}", which has no section`);
+  }
+  if (!/<p class="links">[\s\S]*?<a href="[^"]+"/.test(row)) {
+    throw new Error(`Row "${project}" does not have a link`);
+  }
+}
+
+for (const [, card] of html.matchAll(/<article ([^>]*)>/g)) {
+  if (!/data-project="[^"]+" data-dir="[^"]+"/.test(card)) {
+    throw new Error("A project card is missing data-project or data-dir, so the terminal cannot list it");
+  }
+}
+
+console.log(`Validated ${cards.length} clickable project cards and ${rows.length} project rows`);
