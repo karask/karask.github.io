@@ -12,5 +12,8 @@ homepage or directly by URL. The shortcut ignores editable fields and Alt/Meta
 modifiers. The lab is kept out of navigation and the sitemap. The Daily Signal
 is listed only in the lab.
 
+Shared links show `img/og-card.png`, a 1200x630 screenshot of
+`scripts/og-card.html`.
+
 Serve locally with `scripts/serve` (install deps once with `scripts/install`).
 Deployed by GitHub Pages from `master`; custom domain `kkarasavvas.com` (CNAME).
