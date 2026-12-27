@@ -22,36 +22,18 @@ redirect_from:
     across Bitcoin and AI. Off-hours: designing tabletop worlds and small games.
   </p>
 
-  <p class="cmd"><span class="sh">$</span> <span class="bin">ls</span> ~/projects</p>
+  <p class="cmd"><span class="sh">$</span> <span class="bin">ls</span> ~/projects <span class="cursor" aria-hidden="true"></span></p>
   <p class="ls-out"><a href="#bitcoin">bitcoin/</a> <a href="#rpg">rpg/</a> <a href="#other">other/</a></p>
-
-  <!-- Working prompt (js/terminal.js); hidden when JavaScript is off -->
-  <div class="terminal" id="terminal">
-    <div class="term-out" id="term-out" role="log" aria-label="Terminal output" tabindex="-1"></div>
-    <form class="term-line" id="term-form" autocomplete="off">
-      <label for="term-input"><span id="term-cwd"></span><span class="sh">$</span><span class="sr-only"> Type a command, for example help</span></label>
-      <span class="term-field">
-        <input id="term-input" type="text" enterkeyhint="go" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="200" placeholder="type help, or tap one below">
-        <span class="cursor" aria-hidden="true"></span>
-      </span>
-    </form>
-    <p class="term-chips" id="term-chips" aria-label="Ready-made commands" role="group">
-      <button type="button">help</button>
-      <button type="button">ls bitcoin</button>
-      <button type="button">ls rpg</button>
-      <button type="button">open fantasy-crux</button>
-      <button type="button">theme</button>
-    </p>
-  </div>
 </section>
 
 <section id="work">
 
-  <p class="cmd group-cmd" id="featured"><span class="sh">$</span> <span class="bin">ls</span> ~/projects/featured</p>
+  <p class="cmd group-cmd" id="bitcoin"><span class="sh">$</span> <span class="bin">ls</span> ~/projects/bitcoin</p>
   <div class="panes">
 
-    <article data-project="python-bitcoin-utils" data-dir="bitcoin" class="pane wide">
+    <article class="pane wide">
       <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
         <a class="name" href="https://github.com/karask/python-bitcoin-utils">python-bitcoin-utils</a>
         <span class="meta">2017&ndash; · python · library</span>
       </div>
@@ -76,8 +58,69 @@ addr = priv.get_public_key().get_segwit_address()  <span class="c"># P2WPKH</spa
       </div>
     </article>
 
-    <article data-project="bitcoin-graffiti" data-dir="bitcoin" class="pane">
+    <article class="pane">
       <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/bitcoin-textbook">bitcoin-textbook</a>
+        <span class="meta">2020&ndash; · book</span>
+      </div>
+      <img src="/img/projects/bitcoin-textbook.jpg" alt="Cover of the Bitcoin Programming textbook" loading="lazy">
+      <div class="pane-body">
+        <p>
+          An open-source (CC BY-SA) textbook on Bitcoin programming — a practical
+          guide full of command-line and Python examples, built on
+          python-bitcoin-utils.
+        </p>
+        <p class="links">
+          <a href="/bitcoin-textbook">read &#8599;</a>
+          <a href="/assets/bitcoin-textbook.pdf">pdf</a>
+          <a href="https://github.com/karask/bitcoin-textbook">github &#8599;</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/bitcoin-education/">bitcoin-education</a>
+        <span class="meta">interactive learning lab</span>
+      </div>
+      <img src="/img/projects/bitcoin-education.jpg" alt="Bit by Bit — an interactive walkthrough of Bitcoin address creation" loading="lazy">
+      <div class="pane-body">
+        <p>
+          Bit by Bit — a hands-on Bitcoin learning lab. Change inputs and follow
+          each transformation from public key to address, with real calculations
+          powered by python-bitcoin-utils in your browser.
+        </p>
+        <p class="links">
+          <a href="/bitcoin-education/">learn &#8599;</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/bitcoin-tools/">bitcoin-tools</a>
+        <span class="meta">2026 · private toolbox</span>
+      </div>
+      <img src="/img/projects/bitcoin-tools.jpg" alt="Bitcoin Tools — simple, private Bitcoin tools explained in plain English" loading="lazy">
+      <div class="pane-body">
+        <p>
+          Simple, private Bitcoin tools — check an address, decode a transaction,
+          rescue a stuck payment or price a fee — with every result explained in
+          plain English. Runs in your browser; never asks for keys.
+        </p>
+        <p class="links">
+          <a href="/bitcoin-tools/">use &#8599;</a>
+          <a href="https://github.com/karask/bitcoin-tools">github &#8599;</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
         <a class="name" href="https://bitcoingraffiti.net/">bitcoin-graffiti</a>
         <span class="meta">2026 · on-chain archive</span>
       </div>
@@ -94,8 +137,56 @@ addr = priv.get_public_key().get_segwit_address()  <span class="c"># P2WPKH</spa
       </div>
     </article>
 
-    <article data-project="fantasy-crux" data-dir="rpg" class="pane">
+    <article class="pane">
       <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/bitcoin-history/">bitcoin-history</a>
+        <span class="meta">2026 · interactive history</span>
+      </div>
+      <img src="/img/projects/bitcoin-history.jpg" alt="Bitcoin Timechain — The history of an idea in motion" loading="lazy">
+      <div class="pane-body">
+        <p>
+          A ride through Bitcoin history on a 3D roller coaster shaped by its
+          price — explore key moments, historical exhibits and the stories
+          behind them, with sources for further reading.
+        </p>
+        <p class="links">
+          <a href="/bitcoin-history/">explore &#8599;</a>
+          <a href="https://github.com/karask/bitcoin-history">github &#8599;</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="https://verifiable-pdfs.org/">blockchain-credentials</a>
+        <span class="meta">2017 · platform</span>
+      </div>
+      <img src="/img/projects/verifiable-pdfs.jpg" alt="verifiable-pdfs.org — Verifiable PDFs project site" loading="lazy">
+      <div class="pane-body">
+        <p>
+          Architected and built the University of Nicosia's blockchain certificate
+          platform: easy, fast and independent verification of diplomas and
+          certificates anchored on Bitcoin. Open-sourced as verifiable-pdfs, with
+          a live validator running at UNIC.
+        </p>
+        <p class="links">
+          <a href="https://verifiable-pdfs.org/">site &#8599;</a>
+          <a href="https://github.com/verifiable-pdfs">github &#8599;</a>
+          <a href="https://www.unic.ac.cy/verify/">validator &#8599;</a>
+        </p>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="cmd group-cmd" id="rpg"><span class="sh">$</span> <span class="bin">ls</span> ~/projects/rpg</p>
+  <div class="panes">
+
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
         <a class="name" href="https://fantasycrux.org/">fantasy-crux</a>
         <span class="meta">2020 · ttrpg · d100</span>
       </div>
@@ -113,223 +204,95 @@ addr = priv.get_public_key().get_segwit_address()  <span class="c"># P2WPKH</spa
       </div>
     </article>
 
-  </div>
-
-  <p class="cmd group-cmd" id="bitcoin"><span class="sh">$</span> <span class="bin">ls</span> -l ~/projects/bitcoin</p>
-  <div class="rows">
-
-    <details class="row" data-project="bitcoin-tools" data-dir="bitcoin">
-      <summary>
-        <span class="name">bitcoin-tools</span>
-        <span class="meta">private toolbox</span>
-        <span class="year">2026</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/bitcoin-tools.jpg" alt="Bitcoin Tools — simple, private Bitcoin tools explained in plain English" loading="lazy">
-        <div class="row-text">
-          <p>
-            Simple, private Bitcoin tools — check an address, decode a transaction,
-            rescue a stuck payment or price a fee — with every result explained in
-            plain English. Runs in your browser; never asks for keys.
-          </p>
-          <p class="links">
-            <a href="/bitcoin-tools/">use &#8599;</a>
-            <a href="https://github.com/karask/bitcoin-tools">github &#8599;</a>
-          </p>
-        </div>
-      </div>
-    </details>
-
-    <details class="row" data-project="bitcoin-education" data-dir="bitcoin">
-      <summary>
-        <span class="name">bitcoin-education</span>
-        <span class="meta">interactive learning lab</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/bitcoin-education.jpg" alt="Bit by Bit — an interactive walkthrough of Bitcoin address creation" loading="lazy">
-        <div class="row-text">
-          <p>
-            Bit by Bit — a hands-on Bitcoin learning lab. Change inputs and follow
-            each transformation from public key to address, with real calculations
-            powered by python-bitcoin-utils in your browser.
-          </p>
-          <p class="links">
-            <a href="/bitcoin-education/">learn &#8599;</a>
-          </p>
-        </div>
-      </div>
-    </details>
-
-    <details class="row" data-project="bitcoin-textbook" data-dir="bitcoin">
-      <summary>
-        <span class="name">bitcoin-textbook</span>
-        <span class="meta">book</span>
-        <span class="year">2020&ndash;</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/bitcoin-textbook.jpg" alt="Cover of the Bitcoin Programming textbook" loading="lazy">
-        <div class="row-text">
-          <p>
-            An open-source (CC BY-SA) textbook on Bitcoin programming — a practical
-            guide full of command-line and Python examples, built on
-            python-bitcoin-utils.
-          </p>
-          <p class="links">
-            <a href="/bitcoin-textbook">read &#8599;</a>
-            <a href="/assets/bitcoin-textbook.pdf">pdf</a>
-            <a href="https://github.com/karask/bitcoin-textbook">github &#8599;</a>
-          </p>
-        </div>
-      </div>
-    </details>
-
-    <details class="row" data-project="bitcoin-history" data-dir="bitcoin">
-      <summary>
-        <span class="name">bitcoin-history</span>
-        <span class="meta">interactive history</span>
-        <span class="year">2026</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/bitcoin-history.jpg" alt="Bitcoin Timechain — The history of an idea in motion" loading="lazy">
-        <div class="row-text">
-          <p>
-            A ride through Bitcoin history on a 3D roller coaster shaped by its
-            price — explore key moments, historical exhibits and the stories
-            behind them, with sources for further reading.
-          </p>
-          <p class="links">
-            <a href="/bitcoin-history/">explore &#8599;</a>
-            <a href="https://github.com/karask/bitcoin-history">github &#8599;</a>
-          </p>
-        </div>
-      </div>
-    </details>
-
-    <details class="row" data-project="blockchain-credentials" data-dir="bitcoin">
-      <summary>
-        <span class="name">blockchain-credentials</span>
-        <span class="meta">platform</span>
-        <span class="year">2017</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/verifiable-pdfs.jpg" alt="verifiable-pdfs.org — Verifiable PDFs project site" loading="lazy">
-        <div class="row-text">
-          <p>
-            Architected and built the University of Nicosia's blockchain certificate
-            platform: easy, fast and independent verification of diplomas and
-            certificates anchored on Bitcoin. Open-sourced as verifiable-pdfs, with
-            a live validator running at UNIC.
-          </p>
-          <p class="links">
-            <a href="https://verifiable-pdfs.org/">site &#8599;</a>
-            <a href="https://github.com/verifiable-pdfs">github &#8599;</a>
-            <a href="https://www.unic.ac.cy/verify/">validator &#8599;</a>
-          </p>
-        </div>
-      </div>
-    </details>
-
-  </div>
-
-  <p class="cmd group-cmd" id="rpg"><span class="sh">$</span> <span class="bin">ls</span> -l ~/projects/rpg</p>
-  <div class="rows">
-
-    <details class="row" data-project="empire-of-gatan" data-dir="rpg">
-      <summary>
-        <span class="name">empire-of-gatan</span>
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/empire-of-gatan-story">empire-of-gatan</a>
         <span class="meta">campaign storyboard</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/empire-of-gatan.jpg" alt="The Empire of Gatan — storyboard of the first Fantasy Crux campaign" loading="lazy">
-        <div class="row-text">
-          <p>
-            The first play-testing campaign of Fantasy Crux — the characters'
-            deeds captured and made into a storyboard.
-          </p>
-          <p class="links">
-            <a href="/empire-of-gatan-story">watch &#8599;</a>
-          </p>
-        </div>
       </div>
-    </details>
+      <img src="/img/projects/empire-of-gatan.jpg" alt="The Empire of Gatan — storyboard of the first Fantasy Crux campaign" loading="lazy">
+      <div class="pane-body">
+        <p>
+          The first play-testing campaign of Fantasy Crux — the characters'
+          deeds captured and made into a storyboard.
+        </p>
+        <p class="links">
+          <a href="/empire-of-gatan-story">watch &#8599;</a>
+        </p>
+      </div>
+    </article>
 
-    <details class="row" data-project="rpg-soundscape" data-dir="rpg">
-      <summary>
-        <span class="name">rpg-soundscape</span>
-        <span class="meta">gm soundboard</span>
-        <span class="year">2026</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/rpg-soundscape.jpg" alt="RPG Soundscape — soundboard for tabletop game masters" loading="lazy">
-        <div class="row-text">
-          <p>
-            A soundboard for game masters — ambient music, sound effects and
-            playlists at your fingertips, to set the scene at the table.
-          </p>
-          <p class="links">
-            <a href="https://rpg-soundscape.pages.dev/">open &#8599;</a>
-          </p>
-        </div>
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="https://rpg-soundscape.pages.dev/">rpg-soundscape</a>
+        <span class="meta">2026 · gm soundboard</span>
       </div>
-    </details>
+      <img src="/img/projects/rpg-soundscape.jpg" alt="RPG Soundscape — soundboard for tabletop game masters" loading="lazy">
+      <div class="pane-body">
+        <p>
+          A soundboard for game masters — ambient music, sound effects and
+          playlists at your fingertips, to set the scene at the table.
+        </p>
+        <p class="links">
+          <a href="https://rpg-soundscape.pages.dev/">open &#8599;</a>
+        </p>
+      </div>
+    </article>
 
   </div>
 
-  <p class="cmd group-cmd" id="other"><span class="sh">$</span> <span class="bin">ls</span> -l ~/projects/other</p>
-  <div class="rows">
+  <p class="cmd group-cmd" id="other"><span class="sh">$</span> <span class="bin">ls</span> ~/projects/other</p>
+  <div class="panes">
 
-    <details class="row" data-project="crypto-regime-lab" data-dir="other">
-      <summary>
-        <span class="name">crypto-regime-lab</span>
-        <span class="meta">market research</span>
-        <span class="year">2026</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/crypto-regime-lab.jpg" alt="Crypto Regime Lab — Bitcoin trend-regime chart and indicator thresholds" loading="lazy">
-        <div class="row-text">
-          <p>
-            Transparent daily and weekly trend-regime research across
-            cryptocurrencies and stocks — confirmed-candle signals and exact
-            indicator thresholds, without the black box.
-          </p>
-          <p class="links">
-            <a href="https://bitcoin-trend-indicators.pages.dev/">open &#8599;</a>
-          </p>
-        </div>
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="https://bitcoin-trend-indicators.pages.dev/">crypto-regime-lab</a>
+        <span class="meta">2026 · market research</span>
       </div>
-    </details>
+      <img src="/img/projects/crypto-regime-lab.jpg" alt="Crypto Regime Lab — Bitcoin trend-regime chart and indicator thresholds" loading="lazy">
+      <div class="pane-body">
+        <p>
+          Transparent daily and weekly trend-regime research across
+          cryptocurrencies and stocks — confirmed-candle signals and exact
+          indicator thresholds, without the black box.
+        </p>
+        <p class="links">
+          <a href="https://bitcoin-trend-indicators.pages.dev/">open &#8599;</a>
+        </p>
+      </div>
+    </article>
 
-    <details class="row" data-project="fun-sims" data-dir="other">
-      <summary>
-        <span class="name">fun-sims</span>
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/fun-sims/">fun-sims</a>
         <span class="meta">interactive simulations</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/fun-sims.jpg" alt="Simulation Hub — an ant colony simulation with environment controls" loading="lazy">
-        <div class="row-text">
-          <p>Interactive simulations to explore ant colonies, the solar system and city life.</p>
-          <p class="links">
-            <a href="/fun-sims/">explore &#8599;</a>
-          </p>
-        </div>
       </div>
-    </details>
+      <img src="/img/projects/fun-sims.jpg" alt="Simulation Hub — an ant colony simulation with environment controls" loading="lazy">
+      <div class="pane-body">
+        <p>Interactive simulations to explore ant colonies, the solar system and city life.</p>
+        <p class="links">
+          <a href="/fun-sims/">explore &#8599;</a>
+        </p>
+      </div>
+    </article>
 
-    <details class="row" data-project="fun-games" data-dir="other">
-      <summary>
-        <span class="name">fun-games</span>
+    <article class="pane">
+      <div class="pane-title">
+        <span class="dots" aria-hidden="true">&#9679;&#9679;&#9679;</span>
+        <a class="name" href="/fun-games">fun-games</a>
         <span class="meta">web games</span>
-      </summary>
-      <div class="row-body">
-        <img src="/img/projects/fun-games.jpg" alt="Tiny Games Hub — collection of small web games" loading="lazy">
-        <div class="row-text">
-          <p>Small games built for the joy of it.</p>
-          <p class="links">
-            <a href="/fun-games">play &#8599;</a>
-          </p>
-        </div>
       </div>
-    </details>
+      <img src="/img/projects/fun-games.jpg" alt="Tiny Games Hub — collection of small web games" loading="lazy">
+      <div class="pane-body">
+        <p>Small games built for the joy of it.</p>
+        <p class="links">
+          <a href="/fun-games">play &#8599;</a>
+        </p>
+      </div>
+    </article>
 
   </div>
 </section>
@@ -353,5 +316,3 @@ addr = priv.get_public_key().get_segwit_address()  <span class="c"># P2WPKH</spa
     <span class="sh">$</span> <span class="bin">cd</span> <a href="/archive/">/archive/</a> <span class="arrow"># everything else lives here</span>
   </p>
 </section>
-
-<script src="/js/terminal.js" defer></script>
